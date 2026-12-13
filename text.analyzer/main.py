@@ -305,33 +305,32 @@ def get_top_words(frequency):
 
 # 13. Find repeated phrases
 
-def get_ngrams(words, size, stopwords):
+
+def get_ngrams(words, n, stopwords):
 
     phrases = {}
 
-    for i in range(len(words) - size + 1):
+    for i in range(len(words) - n + 1):
 
-        phrase_words = words[i:i + size]
+        phrase_words = words[i:i + n]
 
-        phrase = " ".join(phrase_words)
+        if not any(word in stopwords for word in phrase_words):
 
-        if phrase in phrases:
-            phrases[phrase] += 1
+            phrase = " ".join(phrase_words)
 
-        else:
-            phrases[phrase] = 1
+            if phrase in phrases:
+                phrases[phrase] += 1
+            else:
+                phrases[phrase] = 1
 
-    repeated = {}
+    repeated_phrases = {}
 
     for phrase in phrases:
 
         if phrases[phrase] > 1:
-            repeated[phrase] = phrases[phrase]
+            repeated_phrases[phrase] = phrases[phrase]
 
-    return repeated
-
-
-
+    return repeated_phrases
 
 # 14. Sentiment analysis with negation
 
