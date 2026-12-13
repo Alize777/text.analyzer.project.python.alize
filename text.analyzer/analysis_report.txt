@@ -1,0 +1,36 @@
+===== TEXT ANALYSIS REPORT =====
+
+--- STRUCTURAL METRICS ---
+Characters: 132
+Characters without spaces: 107
+Total words: 23
+Numeric tokens: ['2.5']
+Unique words: 16
+Sentences: 3
+Average sentence length: 7.67
+Average word length: 4.26
+Longest word: reviewed
+Shortest word: dr
+
+--- READABILITY ---
+Estimated syllables: 30
+Flesch Reading Ease: 88.71 (Easy)
+Flesch-Kincaid Grade Level: 2.79
+Type-Token Ratio: 69.57%
+
+--- TOP KEYWORDS ---
+plan: 2
+clear: 2
+dr: 1
+smith: 1
+reviewed: 1
+
+--- REPEATED 2-WORD PHRASES ---
+
+--- REPEATED 3-WORD PHRASES ---
+
+--- SENTIMENT ANALYSIS ---
+Positive signals: ['clear', 'clear', 'was not worried']
+Negative signals: []
+Sentiment score: 3
+Overall tone: Positive
