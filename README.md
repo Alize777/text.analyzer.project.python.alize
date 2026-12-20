@@ -12,7 +12,7 @@ You can watch the project presentation and demonstration video here:
 
 [Presentation](https://docs.google.com/presentation/d/1o13MndY5Gx9wdZ01wdkJOMO73MGhiZsK/edit?slide=id.p19#slide=id.p19)
 
-[VIDEO](https://drive.google.com/drive/folders/1WjNp2-N0C_O7MlA15GnajkcBsx3rFl4n?usp=drive_link)
+[VIDEO](https://drive.google.com/drive/folders/1WjNp2-N0C_O7MlA15GnajkcBsx3rFl4n)
 
 ## Project Features
 
